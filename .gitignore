@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+
+# Credentials and local state
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.har
+cookies*.json
+*.log
+
+# Local media and executable dependencies
+downloads/
+*.part
+*.mp4
+*.mkv
+*.webm
+*.exe
+*.zip
+tools/
+.ref/
+.preview/
+逆向方法.md
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
